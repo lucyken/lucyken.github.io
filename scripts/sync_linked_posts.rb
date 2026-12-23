@@ -88,10 +88,10 @@ def sync_repo(entry, workdir)
   _, err, ok = git(*args, "#{SOURCE_BASE}/#{repo}.git", clone)
   unless ok
     if TOKEN.empty?
-      warn_ci("Skipped #{repo}: it could not be read without LINKED_REPOS_TOKEN. Its posts are not on this build.")
+      warn_ci("Skipped #{repo}: it is private and the BLOG_SYNC_TOKEN secret is not set. Its posts are not on this build.")
       return 0
     end
-    abort("Could not read #{repo} with LINKED_REPOS_TOKEN:\n#{err}")
+    abort("Could not read #{repo} with the BLOG_SYNC_TOKEN secret (expired, or no access to this repo?):\n#{err}")
   end
 
   git("sparse-checkout", "set", "--no-cone", "/#{folder}/", dir: clone)
