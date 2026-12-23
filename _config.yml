@@ -63,4 +63,4 @@ plugins:
 
 # Exclude list
 include: [_pages]
-exclude: [_config.pages.yml, README.md, Gemfile, Gemfile.lock, vendor, LICENSE, .sass-cache, .DS_Store]
+exclude: [scripts, _config.pages.yml, README.md, Gemfile, Gemfile.lock, vendor, LICENSE, .sass-cache, .DS_Store]
