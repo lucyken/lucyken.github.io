@@ -1,6 +1,6 @@
 ## Project for my personal blog
 
-[Check it out](https://lucykbees.github.io)
+[Check it out](https://lucyken.github.io/lucykbees.github.io/)
 
 Thanks for the excellent free layout from the [Halve](https://taylantatli.github.io/Halve/) project.
 
@@ -16,7 +16,7 @@ bundle install
 bundle exec jekyll serve --livereload
 ```
 
-The site is then available at <http://localhost:4000>.
+The site is then available at <http://localhost:4000/lucykbees.github.io/>.
 
 ### Deploying
 

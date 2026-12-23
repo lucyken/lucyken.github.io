@@ -1,7 +1,8 @@
 # Site
 title: Lucy Kendrick
 description: Python, Fashion, Data
-url: https://lucykbees.github.io
+url: https://lucyken.github.io
+baseurl: /lucykbees.github.io                             # repository name; leave empty if the repo is renamed to lucyken.github.io
 logo: /images/lklogo-fini.png                              # Site logo
 locale: en_US
 lang: en
@@ -34,7 +35,7 @@ sass:
 #email:             email
 #twitter:            username
 #facebook:           username
-github_username:    lucykbees
+github_username:    lucyken
 #stackoverflow:     123456/username   from a "http://stackoverflow.com/users/123456/username" link
 #linkedin:          username
 #xing:              username
