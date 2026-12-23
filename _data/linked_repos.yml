@@ -1,0 +1,12 @@
+# Repositories whose blog folder is published on this site.
+#
+# Every Markdown file in the folder becomes a post. Add a repo by adding
+# an entry here and copying .github/workflows/notify-site.yml (see the
+# README) into that repo so pushes there rebuild the site.
+#
+#   repo:   owner/name on GitHub
+#   path:   folder holding the posts (default: blog)
+#   branch: branch to read (default: the repo's default branch)
+
+- repo: lucyken/last-click-attribution
+  path: blog

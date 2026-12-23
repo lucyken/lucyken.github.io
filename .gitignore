@@ -5,3 +5,7 @@ _site
 .bundle
 vendor
 .DS_Store
+
+# Generated at build time by scripts/sync_linked_posts.rb
+_posts/*-linked-*
+assets/linked/

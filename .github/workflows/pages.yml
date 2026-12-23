@@ -4,6 +4,7 @@ on:
   push:
     branches: [master]
   pull_request:
+  # Linked repos start a run this way when their blog folder changes.
   workflow_dispatch:
 
 permissions:
@@ -31,6 +32,11 @@ jobs:
         env:
           PAGES_ORIGIN: ${{ steps.pages.outputs.origin }}
           PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+      - name: Pull in posts from linked repos
+        run: ruby scripts/sync_linked_posts.rb
+        env:
+          LINKED_REPOS_TOKEN: ${{ secrets.BLOG_SYNC_TOKEN }}
+          SITE_BASEURL: ${{ steps.pages.outputs.base_path }}
       - name: Build with Jekyll
         run: |
           configs=_config.yml
