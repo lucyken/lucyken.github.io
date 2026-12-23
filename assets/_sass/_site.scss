@@ -1,3 +1,7 @@
+@use "sass:color";
+@use "variables" as *;
+@use "mixins" as *;
+
 .block-left {
   float: left;
   .content {
@@ -144,7 +148,7 @@ canvas {
   position: absolute;
   top: 73px;
   font-size: 12px;
-  color: darken($white, 40);
+  color: color.adjust($white, $lightness: -40%);
 }
 
 .posts-link {
@@ -238,7 +242,7 @@ canvas {
         em {
           font-size: 20px;
           line-height: 33px;
-          color: darken($white, 40%);
+          color: color.adjust($white, $lightness: -40%);
         }
       }
       &:after {
@@ -411,7 +415,7 @@ canvas {
   h1,
   h2 {
     font-size: 35px;
-    color: lighten($black, 27.8431);
+    color: color.adjust($black, $lightness: 27.8431%);
     &:after {
       position: absolute;
       left: auto;
@@ -427,7 +431,7 @@ canvas {
     }
   }
   p {
-    color: darken($white, 40);
+    color: color.adjust($white, $lightness: -40%);
     font-size: 16px;
     margin: 10px 0;
     padding-top: 0;
@@ -482,7 +486,7 @@ canvas {
   > li {
     margin-bottom: 23px;
     padding-bottom: 20px;
-    border-bottom: 1px solid darken($white, 8.2353);
+    border-bottom: 1px solid color.adjust($white, $lightness: -8.2353%);
     list-style: none;
     &:last-child {
       border: none;
@@ -492,7 +496,7 @@ canvas {
       margin-bottom: 15px;
     }
     p {
-      color: darken($white, 40);
+      color: color.adjust($white, $lightness: -40%);
     }
     .date {
       color: $pink;
@@ -511,7 +515,7 @@ canvas {
     }
   }
   .tags li > a {
-    color: lighten($black, 28%);
+    color: color.adjust($black, $lightness: 28%);
   }
 }
 
@@ -519,9 +523,9 @@ canvas {
   margin-top: 20px;
   > li {
     display: inline-block;
-    background: darken($white, 5%);
+    background: color.adjust($white, $lightness: -5%);
     padding: 7px 10px;
-    color: lighten($black, 28%);
+    color: color.adjust($black, $lightness: 28%);
     font-size: 11px;
     text-transform: uppercase;
     > a {
@@ -558,7 +562,7 @@ canvas {
     margin-bottom: 1.3em;
   }
   small {
-    color: darken($white, 40);
+    color: color.adjust($white, $lightness: -40%);
     font-size: 16px;
     margin-bottom: 10px;
     display: block;
@@ -656,7 +660,7 @@ canvas {
 .date-highlight {
   text-align: center;
   margin: 50px 0;
-  color: darken($white, 40);
+  color: color.adjust($white, $lightness: -40%);
   display: -webkit-box;
   display: -moz-box;
   display: -ms-flexbox;
@@ -795,7 +799,7 @@ canvas {
     display: block;
   }
   a {
-    color: lighten($black, 45);
+    color: color.adjust($black, $lightness: 45%);
   }
   li {
     list-style-type: none;
@@ -804,7 +808,7 @@ canvas {
   .tag,
   .category {
     display: inline-block;
-    background-color: darken($white, 3%);
+    background-color: color.adjust($white, $lightness: -3%);
     border-radius: 2px;
     text-decoration: none;
     transition: all 0.3s ease-in-out;
@@ -816,10 +820,10 @@ canvas {
       padding: 2px 6px;
     }
     .count {
-      background-color: darken($white, 8%);
+      background-color: color.adjust($white, $lightness: -8%);
     }
     &:hover {
-      background-color: darken($white, 8%);
+      background-color: color.adjust($white, $lightness: -8%);
     }
   }
 }
@@ -838,8 +842,8 @@ canvas {
     min-width: 5.5em;
     font-size: 0.8em;
     font-weight: 400;
-    background-color: darken($white, 5%);
-    color: darken($white, 35%) !important;
+    background-color: color.adjust($white, $lightness: -5%);
+    color: color.adjust($white, $lightness: -35%) !important;
     text-align: center;
     white-space: nowrap;
     vertical-align: middle;
@@ -860,12 +864,32 @@ canvas {
       color: $white !important;
     }
     &.disabled {
-      background-color: darken($white, 3%);
-      color:darken($white, 15%) !important;
+      background-color: color.adjust($white, $lightness: -3%);
+      color:color.adjust($white, $lightness: -15%) !important;
       &:hover {
-        background-color: darken($white, 3%);
-        color:darken($white, 15%) !important;
+        background-color: color.adjust($white, $lightness: -3%);
+        color:color.adjust($white, $lightness: -15%) !important;
       }
     }
+  }
+}
+
+// Image lightbox (native <dialog>)
+.lightbox {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  max-width: 95vw;
+  max-height: 95vh;
+  cursor: zoom-out;
+  &::backdrop {
+    background: rgba($black, 0.8);
+  }
+  img {
+    display: block;
+    max-width: 95vw;
+    max-height: 95vh;
+    width: auto;
+    height: auto;
   }
 }

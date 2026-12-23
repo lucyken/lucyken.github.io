@@ -57,7 +57,7 @@ GOOD LUCK
 [udacity]: https://eu.udacity.com/courses/data-science
 [Best-DS-Courses]:  https://medium.freecodecamp.org/i-ranked-all-the-best-data-science-intro-courses-based-on-thousands-of-data-points-db5dc7e3eb8e
 [udacity-intro]:  https://www.class-central.com/course/udacity-intro-to-data-analysis-4937 
-[oreilly]:  http://shop.oreilly.com/product/0636920033400.do
+[oreilly]:  https://shop.oreilly.com/product/0636920033400.do
 [kdnuggets]: https://www.kdnuggets.com/ 
 [kaggle]: https://www.kaggle.com/
 [data-camp]: https://www.datacamp.com/home

@@ -42,8 +42,8 @@ I started with my usual search topics "Visualisation stock and sales data"... "V
 I then went for an image search.. "merchandising dash boards".. then finally checked out blog posts on [Edited](https://edited.com/blog). 
 
 <figure class="half">
-    <a href="/images/edited1.png"><img src="/images/edited1.png"></a>
-    <a href="/images/edited2.png"><img src="/images/edited2.png"></a>
+    <a href="{{ '/images/edited1.png' | relative_url }}"><img src="{{ '/images/edited1.png' | relative_url }}" alt=""></a>
+    <a href="{{ '/images/edited2.png' | relative_url }}"><img src="{{ '/images/edited2.png' | relative_url }}" alt=""></a>
     <figcaption>Images showing modern fashion sales data visualisations from edited blog.</figcaption>
 </figure>
 
@@ -83,7 +83,7 @@ Finally we have the swarm plot. In this plot each dot represents a line item, He
 And it also unmasks the average cover of the other categories, Now you can see that many clothing and bag items are under performing on cover compared to the average cover of there categories. 
 
 <figure>
-	<a href="/images/swarm.png"><img src="/images/swarm.png"></a>
+	<a href="{{ '/images/swarm.png' | relative_url }}"><img src="{{ '/images/swarm.png' | relative_url }}" alt=""></a>
 </figure>
 
 Why choose swarm over a standard bar chart or summary table?: 

@@ -1,7 +1,26 @@
+## Project for my personal blog
 
-## project for my personal blog 
+[Check it out](https://lucyken.github.io)
 
-[Check it out](https://lucykbees.github.io)
+Thanks for the excellent free layout from the [Halve](https://taylantatli.github.io/Halve/) project.
 
+### Running locally
 
-Thanks for the excellent free layout from [halve](https://taylantatli.github.io/Halve/) project 
+Requires Ruby (version in `.ruby-version`) and Bundler.
+
+```bash
+bundle install
+```
+
+```bash
+bundle exec jekyll serve --livereload
+```
+
+The site is then available at <http://localhost:4000>.
+
+### Deploying
+
+Pushing to `master` builds the site with Jekyll 4 and deploys it to GitHub Pages
+through the workflow in `.github/workflows/pages.yml`. For this to work, the
+repository's **Settings → Pages → Build and deployment → Source** must be set
+to **GitHub Actions**.

@@ -2,12 +2,10 @@
 sitemap: false
 ---
 
-@import "variables";
-@import "reset";
-@import "base";
-@import "site";
-@import "utilities";
-@import "syntax";
-@import "vendor/fonts";
-@import "vendor/font-awesome/font-awesome";
-@import "vendor/magnific-popup/magnific-popup";
+@use "reset";
+@use "base";
+@use "site";
+@use "utilities";
+@use "syntax";
+@use "vendor/fonts";
+@use "vendor/font-awesome/font-awesome";
