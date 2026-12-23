@@ -2,7 +2,6 @@
 title: Lucy Kendrick
 description: Python, Fashion, Data
 url: https://lucyken.github.io
-baseurl: /lucykbees.github.io                             # repository name; leave empty if the repo is renamed to lucyken.github.io
 logo: /images/lklogo-fini.png                              # Site logo
 locale: en_US
 lang: en
