@@ -26,7 +26,8 @@ jobs:
         uses: actions/configure-pages@v6
       - name: Point the site at its real GitHub Pages address
         if: github.event_name != 'pull_request'
-        run: printf 'url: "%s"\nbaseurl: "%s"\n' "$PAGES_ORIGIN" "$PAGES_BASE_PATH" > _config.pages.yml
+        run: |
+          printf 'url: "%s"\nbaseurl: "%s"\n' "$PAGES_ORIGIN" "$PAGES_BASE_PATH" > _config.pages.yml
         env:
           PAGES_ORIGIN: ${{ steps.pages.outputs.origin }}
           PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
