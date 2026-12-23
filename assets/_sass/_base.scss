@@ -1,15 +1,6 @@
-@mixin clearfix {
-  *zoom: 1;
-  &:before,
-  &:after {
-    display: table;
-    content: "";
-    line-height: 0;
-  }
-  &:after {
-    clear: both;
-  }
-}
+@use "sass:color";
+@use "variables" as *;
+@use "mixins" as *;
 
 html {
   line-height: 1;
@@ -141,7 +132,7 @@ figure {
   @include clearfix();
   figcaption {
     margin-bottom: 0.5em;
-    color: lighten($black, 50%);
+    color: color.adjust($black, $lightness: 50%);
     font-size: 0.85em;
     width: 100%;
     text-align: center;
@@ -221,9 +212,9 @@ cite {
 
 // definition lists
 dt {
-  border: 1px solid darken($white, 7%);
+  border: 1px solid color.adjust($white, $lightness: -7%);
   padding: 0.5em;
-  background-color: darken($white, 5%);
+  background-color: color.adjust($white, $lightness: -5%);
   font-weight: bold;
 }
 
@@ -231,7 +222,7 @@ dd {
   padding: 0.5em 1em;
   margin-left: 0;
   margin-bottom: 2em;
-  border: 1px solid darken($white, 7%);
+  border: 1px solid color.adjust($white, $lightness: -7%);
   border-top: 0;
 }
 
@@ -239,24 +230,24 @@ dd {
 table {
   width: 100%;
   border-collapse: collapse;
-  border: 1px solid darken($white, 7%);
+  border: 1px solid color.adjust($white, $lightness: -7%);
   margin-bottom: 1em;
 }
 
 thead {
-  background-color: darken($white, 5%);
-  border-bottom: 1px solid darken($white, 7%);
+  background-color: color.adjust($white, $lightness: -5%);
+  border-bottom: 1px solid color.adjust($white, $lightness: -7%);
 }
 
 tr,
 td {
-  border-bottom: 1px solid darken($white, 7%);
+  border-bottom: 1px solid color.adjust($white, $lightness: -7%);
 }
 
 th,
 td {
   text-align: center;
-  border-right: 1px solid darken($white, 7%);
+  border-right: 1px solid color.adjust($white, $lightness: -7%);
   padding: 0.5em;
   a {
     text-decoration: none !important;
@@ -296,6 +287,6 @@ pre {
     padding: 0.1rem 0.2rem;
     font-size: 0.9em;
     border-radius: 2px;
-    background-color: darken($white, 5%);
+    background-color: color.adjust($white, $lightness: -5%);
     font-family: $base-font;
   }

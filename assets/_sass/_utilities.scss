@@ -1,3 +1,7 @@
+@use "sass:color";
+@use "variables" as *;
+@use "mixins" as *;
+
 // circle
 .circle {
   border-radius: 50%;
@@ -31,8 +35,8 @@
   margin-bottom: 0.5em;
   font-size: 0.8em;
   font-weight: 400;
-  background-color: darken($white, 7%);
-  color: lighten($black, 20%);
+  background-color: color.adjust($white, $lightness: -7%);
+  color: color.adjust($black, $lightness: 20%);
   text-align: center;
   white-space: nowrap;
   vertical-align: middle;
@@ -45,66 +49,66 @@
   -ms-user-select: none;
   user-select: none;
   &:hover {
-    background-color: mix($gray, $blue, 40%);
-    border: 1px solid mix($gray, $blue, 40%);
-    color: darken($white, 5%);
+    background-color: color.mix($gray, $blue, 40%);
+    border: 1px solid color.mix($gray, $blue, 40%);
+    color: color.adjust($white, $lightness: -5%);
   }
   &_info {
-    background-color: lighten($aqua, 10%);
+    background-color: color.adjust($aqua, $lightness: 10%);
     &:hover {
-      background-color: darken($aqua, 5%);
-      border-color: darken($aqua, 5%);
+      background-color: color.adjust($aqua, $lightness: -5%);
+      border-color: color.adjust($aqua, $lightness: -5%);
     }
   }
   &_warning {
-    background-color: lighten($yellow, 10%);
+    background-color: color.adjust($yellow, $lightness: 10%);
     &:hover {
-      background-color: darken($yellow, 5%);
-      border-color: darken($yellow, 5%);
+      background-color: color.adjust($yellow, $lightness: -5%);
+      border-color: color.adjust($yellow, $lightness: -5%);
     }
   }
   &_success{
-    background-color: lighten($gold, 10%);
+    background-color: color.adjust($gold, $lightness: 10%);
     &:hover {
-      background-color: darken($gold, 5%);
-      border-color: darken($gold, 5%);
+      background-color: color.adjust($gold, $lightness: -5%);
+      border-color: color.adjust($gold, $lightness: -5%);
     }
   }
   &_danger {
-    background-color: lighten($red, 10%);
+    background-color: color.adjust($red, $lightness: 10%);
     &:hover {
-      background-color: darken($red, 5%);
-      border-color: darken($red, 5%);
+      background-color: color.adjust($red, $lightness: -5%);
+      border-color: color.adjust($red, $lightness: -5%);
     }
   }
   &_facebook {
     background-color: #3b5998;
     color: $white !important;
     &:hover {
-      background-color: mix($white, #3b5998, 25%);
-      border-color: mix($white, #3b5998, 25%);
+      background-color: color.mix($white, #3b5998, 25%);
+      border-color: color.mix($white, #3b5998, 25%);
     }
   }
-  &_google-plus {
-    background-color: #dc4e41;
+  &_linkedin {
+    background-color: #0a66c2;
     color: $white !important;
     &:hover {
-      background-color: mix($white, #dc4e41, 25%);
-      border-color: mix($white, #dc4e41, 25%);
+      background-color: color.mix($white, #0a66c2, 25%);
+      border-color: color.mix($white, #0a66c2, 25%);
     }
   }
   &_twitter {
     background-color: #55acee;
     color: $white !important;
     &:hover {
-      background-color: mix($white, #55acee, 25%);
-      border-color: mix($white, #55acee, 25%);
+      background-color: color.mix($white, #55acee, 25%);
+      border-color: color.mix($white, #55acee, 25%);
     }
   }
 }
 a.btn {
   text-decoration: none;
-  color: lighten($black, 30%);
+  color: color.adjust($black, $lightness: 30%);
 }
 
 // notice
@@ -113,7 +117,7 @@ a.btn {
   padding: 1em;
   font-size: 0.9em !important;
   text-indent: initial; // override
-  background-color: mix(#fff, $notice-color, 90%);
+  background-color: color.mix(#fff, $notice-color, 90%);
   border-radius: 2px;
   box-shadow: 0 1px 1px rgba($notice-color, 0.25);
   h4 {
@@ -133,11 +137,11 @@ a.btn {
   a {
     color: $notice-color;
     &:hover {
-      color: mix(#000, $notice-color, 40%);
+      color: color.mix(#000, $notice-color, 40%);
     }
   }
   code {
-    background-color: mix(#fff, $notice-color, 95%)
+    background-color: color.mix(#fff, $notice-color, 95%)
   }
   ul {
     &:last-child {
@@ -147,7 +151,7 @@ a.btn {
 }
 
 .notice {
-  @include notice(darken($white, 30%));
+  @include notice(color.adjust($white, $lightness: -30%));
   &_info {
     @include notice($aqua);
   }

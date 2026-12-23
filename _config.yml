@@ -2,8 +2,10 @@
 title: Lucy Kendrick
 description: Python, Fashion, Data
 url: https://lucykbees.github.io
-logo: lklogo-fini.png                                      # Site logo
+logo: /images/lklogo-fini.png                              # Site logo
 locale: en_US
+lang: en
+author: Lucy Kendrick
 
 # Left Block Images
 background:
@@ -16,24 +18,23 @@ background:
 markdown:           kramdown
 highlighter:        rouge
 kramdown:
+  input:            GFM
   auto_ids:         true
   footnote_nr:      1
   entity_output:    as_char
   toc_levels:       1..6
-  enable_coderay:   false
 sass:
   sass_dir:         assets/_sass
   style:            compressed
 
-# Google Analytics
-#google-analytics: UA-XXXXX-Y
+# Google Analytics 4 measurement ID
+#google-analytics: G-XXXXXXXXXX
 
 # Social Links
 #email:             email
-#google.plus:        username
 #twitter:            username
 #facebook:           username
-github:             lucykbees
+github_username:    lucykbees
 #stackoverflow:     123456/username   from a "http://stackoverflow.com/users/123456/username" link
 #linkedin:          username
 #xing:              username
@@ -54,13 +55,12 @@ github:             lucykbees
 #hackernews:        username
 #behance:           username
 
-# Gems
+# Plugins
 plugins:
   - jekyll-feed
   - jekyll-sitemap
-  - jekyll-gist
   - jekyll-seo-tag
 
 # Exclude list
 include: [_pages]
-exclude: [README.md, Gemfile, Gemfile.lock, src, vendor, CNAME, LICENSE, Rakefile, .sass-cache, .DS_Store]
+exclude: [_config.pages.yml, README.md, Gemfile, Gemfile.lock, vendor, LICENSE, .sass-cache, .DS_Store]
